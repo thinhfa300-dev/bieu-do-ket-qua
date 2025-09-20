@@ -1,0 +1,5 @@
+{
+  "name": "Live Result Grid",
+  "description": "A web application that displays live results from a data source in a specialized grid format. Results are grouped into columns, with new columns starting when the result type changes. The grid shows the most recent data, automatically scrolling as new results arrive.",
+  "requestFramePermissions": []
+}
